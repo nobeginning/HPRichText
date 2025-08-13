@@ -1,4 +1,4 @@
-import { ObservedHPRichText, RichTextOptionModel } from '@ohasasugar/hp-richtext';
+import { ObservedHPRichText, RichTextOptionModel } from '@nobeginning/hp-richtext';
 
 
 @Entry

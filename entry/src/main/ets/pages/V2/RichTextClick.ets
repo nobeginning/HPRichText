@@ -1,4 +1,4 @@
-import { HPRichTextV2, RichTextOptionModelV2 } from '@ohasasugar/hp-richtext';
+import { HPRichTextV2, RichTextOptionModelV2 } from '@nobeginning/hp-richtext';
 import { imgUrl } from '../constant';
 
 @Entry

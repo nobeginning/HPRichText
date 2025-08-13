@@ -175,6 +175,25 @@ class HTMLParser {
       });
     }
 
+    if (node.tag === 'sup') {
+      if (!node.artUIStyleObject) {
+        node.artUIStyleObject = {};
+      }
+      const fSize = (this.baseFontSize as number) * 0.6
+      const offset = (this.baseFontSize as number) * 0.5
+      node.artUIStyleObject['baselineOffset'] = offset;
+      node.artUIStyleObject['fontSize'] = fSize;
+    }
+
+    if (node.tag === 'sub') {
+      if (!node.artUIStyleObject) {
+        node.artUIStyleObject = {};
+      }
+
+      node.artUIStyleObject['baselineOffset'] = -2;
+      node.artUIStyleObject['fontSize'] = (this.baseFontSize as number) * 0.6;
+    }
+
     // 处理font标签样式属性
     if (node.tag === 'font') {
       const styleAttrs = {

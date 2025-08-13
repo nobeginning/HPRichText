@@ -1,4 +1,4 @@
-import { HPRichTextV2, RichTextOptionModelV2 } from '@ohasasugar/hp-richtext';
+import { HPRichTextV2, RichTextOptionModelV2 } from '@nobeginning/hp-richtext';
 import { imgUrl } from '../constant';
 
 @Entry
@@ -7,6 +7,7 @@ struct Index {
   richTextModel: RichTextOptionModelV2 = new RichTextOptionModelV2();
 
   aboutToAppear() {
+    console.log(`==> testTag ==> V2/Index: aboutToAppear`)
     this.richTextModel.richTextOption = {
       content: `
       <h1>h1标签</h1>

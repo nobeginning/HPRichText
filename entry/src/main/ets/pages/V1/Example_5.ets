@@ -1,5 +1,5 @@
-import type { RichTextOption } from '@ohasasugar/hp-richtext';
-import { HPRichText } from '@ohasasugar/hp-richtext';
+import type { RichTextOption } from '@nobeginning/hp-richtext';
+import { HPRichText } from '@nobeginning/hp-richtext';
 
 @Entry
 @Component

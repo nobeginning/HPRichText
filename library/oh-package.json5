@@ -1,9 +1,9 @@
 {
-  "name": "@ohasasugar/hp-richtext",
-  "version": "3.0.9",
-  "description": "hp-richtext, 是一个基于HTML的标签解析，扩展了更多属性和样式的鸿蒙富文本组件，解决了遍历嵌套渲染原生RichText的性能问题。",
-  "homepage": "https://github.com/asasugar/HPRichText",
-  "repository": "https://github.com/asasugar/HPRichText",
+  "name": "@nobeginning/hp-richtext",
+  "version": "0.0.3",
+  "description": "【Based on asasugar/hp-richtext 3.0.9】hp-richtext, 是一个基于HTML的标签解析，扩展了更多属性和样式的鸿蒙富文本组件，解决了遍历嵌套渲染原生RichText的性能问题。",
+  "homepage": "https://github.com/nobeginning/HPRichText",
+  "repository": "https://github.com/nobeginning/HPRichText",
   "keywords": [
     "hp-richtext",
     "rich-text",
@@ -13,7 +13,7 @@
     "ComponentV2"
   ],
   "main": "index.ets",
-  "author": "asasugar",
+  "author": "nobeginning",
   "license": "Apache-2.0",
   "dependencies": {}
 }

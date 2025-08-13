@@ -1,4 +1,4 @@
-import type { FontAttr, OtherAttr, PositionAttr, ShapeAttr } from './artUIBase';
+import type { FontAttr, OtherAttr, PositionAttr, Resource, ShapeAttr } from './artUIBase';
 import type { Nullable } from './common';
 
 export interface Attribute {
@@ -27,6 +27,8 @@ export interface ImageProp {
   margin?: number | string;
   webp?: boolean;
   copyEnable?: boolean;
+  placeholderResource?: Resource;
+  errorResource?: Resource;
 }
 
 export interface CustomHandler {

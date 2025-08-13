@@ -49,6 +49,7 @@ export interface PositionAttr {
   //   x: number;
   //   y: number
   // };
+  baselineOffset?:number;
 }
 
 export interface OtherAttr {

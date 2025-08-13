@@ -6,6 +6,6 @@
   "author": "",
   "license": "",
   "dependencies": {
-    "@ohasasugar/hp-richtext": "file:../library"
+    "@nobeginning/hp-richtext": "file:../library"
   }
 }

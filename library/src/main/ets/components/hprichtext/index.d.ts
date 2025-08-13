@@ -24,6 +24,7 @@ export interface FancySpanOptions extends FontAttr {
     color?: ResourceColor;
   };
   letterSpacing?: string;
+  baselineOffset?: number;
 }
 
 export interface FancyContainerSpanOptions {

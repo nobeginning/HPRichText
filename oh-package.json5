@@ -1,10 +1,10 @@
 {
   "modelVersion": "5.0.0",
-  "name": "@ohasasugar/hp-richtext",
+  "name": "@nobeginning/hp-richtext",
   "version": "1.0.0",
-  "description": "@ohasasugar/hp-richtext效果演示",
-  "homepage": "https://github.com/asasugar/HPRichText",
-  "repository": "https://github.com/asasugar/HPRichText",
+  "description": "@nobeginning/hp-richtext效果演示",
+  "homepage": "https://github.com/nobeginning/HPRichText",
+  "repository": "https://github.com/nobeginning/HPRichText",
   "keywords": [
     "hp-richtext",
     "rich-text",
@@ -12,7 +12,7 @@
     "harmony-rich-text"
   ],
   "main": "./entry/src/main/ets/pages/V2/Index.ets",
-  "author": "asasugar",
+  "author": "nobeginning",
   "license": "Apache-2.0",
   "devDependencies": {
     "@ohos/hypium": "1.0.6"

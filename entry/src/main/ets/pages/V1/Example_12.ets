@@ -1,4 +1,4 @@
-import { HPRichText, RichTextOption } from '@ohasasugar/hp-richtext';
+import { HPRichText, RichTextOption } from '@nobeginning/hp-richtext';
 
 @Entry
 @Component

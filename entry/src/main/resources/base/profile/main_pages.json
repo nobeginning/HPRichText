@@ -1,6 +1,7 @@
 {
   "src": [
     "pages/V1/Index",
-    "pages/V2/Index"
+    "pages/V2/Index",
+    "pages/TestingPage"
   ]
 }

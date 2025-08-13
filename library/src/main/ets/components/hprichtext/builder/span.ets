@@ -1,4 +1,5 @@
 import type { FancySpanOptions, SpanBuilderInstall, TextBuilderOptions } from '../index';
+import { LengthMetrics } from '@kit.ArkUI';
 
 @Builder
 export function spanBuilder($$: TextBuilderOptions, install: SpanBuilderInstall) {
@@ -55,6 +56,7 @@ function fancySpan($$: FancySpanOptions = {}) {
   .fontStyle($$.fontStyle)
   .fontWeight($$.fontWeight)
   .fontFamily($$.fontFamily)
+  .baselineOffset(LengthMetrics.vp($$.baselineOffset))
   .letterSpacing($$.letterSpacing)
   .decoration($$.decoration ?? { type: TextDecorationType.None }) // 避免push到子节点的时候，继承 Text 的属性
 }
